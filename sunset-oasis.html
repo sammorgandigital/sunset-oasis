@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunset Oasis | Private Saltwater Pool in San Diego</title>
+<meta name="description" content="Rent Sunset Oasis by the hour: a private saltwater pool in San Diego with two waterfalls, a hot tub, a Baja shelf and colour changing lights. Up to 25 guests.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --dusk:#13233a; --dusk-2:#1c3352; --ink:#1d2433; --muted:#5d6676;
+  --coral:#f2775a; --coral-d:#de5f42; --amber:#f6b15c; --aqua:#2fb6c6; --aqua-l:#d8f3f5;
+  --sand:#f7f1e8; --stone:#e7dccb; --white:#fff;
+  --r:18px; --shadow:0 18px 40px -18px rgba(19,35,58,.35);
+  --ease:cubic-bezier(.22,.8,.26,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+html,body{overflow-x:hidden}
+body{font-family:'Figtree',system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.05;letter-spacing:-.02em}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-d)}
+.eyebrow::before{content:"";width:26px;height:2px;background:currentColor}
+.h2{font-size:clamp(2rem,4.4vw,3.2rem);margin:.6rem 0 1rem;color:var(--dusk)}
+.lead{color:var(--muted);max-width:56ch;font-size:1.06rem}
+section{padding:clamp(4.5rem,9vw,7rem) 0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:700;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:transform .3s var(--ease),background .3s,box-shadow .3s,color .3s,border-color .3s}
+.btn-primary{background:var(--coral);color:#fff;box-shadow:0 12px 24px -10px rgba(242,119,90,.7)}
+.btn-primary:hover{background:var(--coral-d);transform:translateY(-3px);box-shadow:0 18px 30px -12px rgba(242,119,90,.8)}
+.btn-primary:hover i{transform:translateX(4px)}
+.btn i{transition:transform .3s var(--ease)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--dusk)}
+.btn-outline{border-color:var(--dusk);color:var(--dusk)}
+.btn-outline:hover{background:var(--dusk);color:#fff}
+
+/* Header */
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s,padding .35s;padding:1.1rem 0}
+.nav.scrolled{background:rgba(19,35,58,.94);backdrop-filter:blur(10px);box-shadow:0 8px 24px -14px rgba(0,0,0,.5);padding:.7rem 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-family:'Bricolage Grotesque';font-weight:800;font-size:1.3rem}
+.logo span.mark{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(180deg,var(--amber),var(--coral) 55%,var(--aqua) 56%);color:#fff;font-size:.95rem}
+.menu{display:flex;align-items:center;gap:1.8rem;list-style:none}
+.menu a{color:rgba(255,255,255,.85);font-weight:600;font-size:.95rem;position:relative;transition:color .25s}
+.menu a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-5px;width:100%;height:2px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.menu a:not(.btn):hover{color:#fff}
+.menu a:not(.btn):hover::after{transform:scaleX(1)}
+.menu .btn{padding:.6rem 1.15rem;font-size:.9rem;color:#fff}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;width:44px;height:44px}
+
+/* HERO: far (photo) / mid (copy) / close (deck + ticket) */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;color:#fff;overflow:hidden;padding:0}
+.hero-far{position:absolute;inset:0;z-index:0}
+.hero-far img{width:100%;height:100%;object-fit:cover;object-position:center;animation:settle 2.2s var(--ease) both}
+.hero-far::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(19,35,58,.55) 0%,rgba(19,35,58,.15) 35%,rgba(19,35,58,.35) 62%,rgba(19,35,58,.92) 100%),
+  linear-gradient(90deg,rgba(19,35,58,.6),transparent 60%)}
+@keyframes settle{from{transform:scale(1.08);filter:saturate(.7)}to{transform:scale(1);filter:saturate(1)}}
+.hero-mid{position:relative;z-index:2;flex:1;display:flex;align-items:flex-end;padding:8rem 0 2.5rem}
+.hero-copy{max-width:640px}
+.chip{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .9rem;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);font-size:.85rem;font-weight:600}
+.chip i{color:var(--amber)}
+.hero h1{font-size:clamp(3rem,8.5vw,6.4rem);font-weight:800;margin:1.1rem 0 1rem}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--amber),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:clamp(1.05rem,1.6vw,1.2rem);color:rgba(255,255,255,.88);max-width:50ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.rise{opacity:0;transform:translateY(24px);animation:rise .9s var(--ease) forwards}
+.d1{animation-delay:.2s}.d2{animation-delay:.35s}.d3{animation-delay:.5s}.d4{animation-delay:.7s}.d5{animation-delay:.9s}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* close layer: one booking panel standing on the pool edge */
+.hero-close{position:relative;z-index:3}
+.panel{position:relative;z-index:2;margin-bottom:-34px;background:#fff;color:var(--dusk);border-radius:24px;box-shadow:0 30px 60px -24px rgba(10,18,30,.6);display:grid;grid-template-columns:1.25fr repeat(3,1fr) auto;align-items:center}
+.panel > *{padding:1.3rem 1.4rem}
+.panel > * + *{border-left:1px solid #efe6d8}
+.p-price b{font-family:'Bricolage Grotesque';font-size:2.1rem;font-weight:800;line-height:1}
+.p-price b small{font-size:.9rem;font-weight:600;color:var(--muted)}
+.p-price .stars{color:var(--amber);font-size:.8rem;margin-top:.35rem;display:flex;align-items:center;gap:.15rem}
+.p-price .stars span{color:var(--dusk);font-weight:700;margin-left:.35rem}
+.fact{display:flex;align-items:center;gap:.75rem}
+.fact i{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;background:#fff4ef;color:var(--coral);font-size:1rem;transition:transform .3s var(--ease),background .3s,color .3s}
+.fact:hover i{transform:translateY(-3px);background:var(--coral);color:#fff}
+.fact strong{display:block;font-family:'Bricolage Grotesque';font-size:1.15rem;line-height:1.1}
+.fact span{font-size:.8rem;color:var(--muted);font-weight:600}
+.panel .p-cta{border-left:0;padding-left:.4rem}
+.deck{height:74px;background:linear-gradient(180deg,#efe4d3,#e2d3bb);position:relative;box-shadow:inset 0 10px 18px -12px rgba(0,0,0,.35)}
+.deck::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--aqua),#7fd8e0,var(--aqua))}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* Pool section: split overlapping layout */
+.pool-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.pool-photo{position:relative}
+.pool-photo .main{border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.pool-photo .main img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.pool-photo:hover .main img{transform:scale(1.05)}
+.pool-photo .badge{position:absolute;left:-1.2rem;bottom:2rem;background:var(--dusk);color:#fff;border-radius:16px;padding:1rem 1.2rem;display:flex;gap:.8rem;align-items:center;box-shadow:var(--shadow)}
+.pool-photo .badge i{font-size:1.6rem;color:var(--aqua)}
+.pool-photo .badge b{display:block;font-family:'Bricolage Grotesque';font-size:1.1rem}
+.pool-photo .badge span{font-size:.8rem;opacity:.75}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+.spec{background:#fff;border-radius:16px;padding:1.15rem;border:1px solid #efe6d8;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
+.spec:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:transparent}
+.spec i{color:var(--aqua);font-size:1.25rem;margin-bottom:.6rem}
+.spec b{display:block;font-family:'Bricolage Grotesque';font-size:1.2rem;color:var(--dusk)}
+.spec span{font-size:.88rem;color:var(--muted)}
+.highlights{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
+.highlights li{list-style:none;display:flex;align-items:center;gap:.45rem;background:var(--aqua-l);color:#0f6670;padding:.45rem .85rem;border-radius:999px;font-size:.88rem;font-weight:600}
+
+/* Gallery */
+.gallery{background:var(--dusk);color:#fff}
+.gallery .h2{color:#fff}
+.gallery .lead{color:rgba(255,255,255,.7)}
+.g-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:14px}
+.tile{position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in;border:0;padding:0;background:#22395a}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease),filter .5s}
+.tile::after{content:"\f00e";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;inset:0;display:grid;place-items:center;font-size:1.4rem;color:#fff;background:rgba(19,35,58,.4);opacity:0;transition:opacity .35s}
+.tile:hover img{transform:scale(1.07)}
+.tile:hover::after,.tile:focus-visible::after{opacity:1}
+.t1{grid-column:span 4;grid-row:span 3}.t2{grid-column:span 2;grid-row:span 3}
+.t4,.t5{grid-column:span 3;grid-row:span 2}.t3{grid-column:span 6;grid-row:span 2}
+.lightbox{position:fixed;inset:0;background:rgba(10,18,30,.94);z-index:100;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox img{max-width:90vw;max-height:82vh;border-radius:14px;transform:scale(.95);transition:transform .4s var(--ease)}
+.lightbox.open img{transform:scale(1)}
+.lb-btn{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:52px;height:52px;border-radius:50%;font-size:1.2rem;cursor:pointer;transition:background .25s}
+.lb-btn:hover{background:var(--coral)}
+.lb-close{top:1.2rem;right:1.2rem}.lb-prev{left:1.2rem}.lb-next{right:1.2rem}
+.lb-count{position:absolute;bottom:1.4rem;color:rgba(255,255,255,.75);font-weight:600}
+
+/* Amenities */
+.amen-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.inc{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.8rem}
+.inc div{display:flex;align-items:center;gap:.75rem;padding:.85rem 1rem;background:#fff;border-radius:14px;font-weight:600;font-size:.95rem;transition:transform .3s var(--ease),box-shadow .3s}
+.inc div:hover{transform:translateX(5px);box-shadow:0 10px 24px -16px rgba(19,35,58,.5)}
+.inc i{color:var(--coral);width:22px;text-align:center}
+.addons{background:linear-gradient(160deg,var(--dusk),var(--dusk-2));color:#fff;border-radius:28px;padding:clamp(1.6rem,3vw,2.4rem);position:relative;overflow:hidden}
+.addons::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-90px;top:-90px;background:radial-gradient(circle,rgba(246,177,92,.35),transparent 70%)}
+.addons h3{font-size:1.6rem;margin-bottom:.4rem}
+.addons > p{color:rgba(255,255,255,.7);font-size:.95rem;margin-bottom:1.4rem}
+.addon{display:flex;align-items:center;gap:1rem;padding:1rem 0;border-top:1px solid rgba(255,255,255,.12);position:relative;z-index:1}
+.addon .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.08);color:var(--amber);font-size:1.15rem;transition:background .3s,color .3s}
+.addon:hover .ic{background:var(--amber);color:var(--dusk)}
+.addon div{flex:1}
+.addon b{display:block}
+.addon small{color:rgba(255,255,255,.65)}
+.addon .p{font-family:'Bricolage Grotesque';font-weight:800;font-size:1.3rem;color:var(--amber)}
+
+/* Booking */
+.book{background:linear-gradient(180deg,var(--sand) 0%,#fde6d9 100%)}
+.book-card{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:32px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(19,35,58,.45)}
+.book-left{padding:clamp(1.8rem,4vw,3rem)}
+.book-right{background:var(--dusk);color:#fff;padding:clamp(1.8rem,4vw,3rem);display:flex;flex-direction:column}
+.field{margin-top:1.4rem}
+.field label,.field .lbl{display:block;font-weight:700;font-size:.9rem;margin-bottom:.55rem;color:var(--dusk)}
+.stepper{display:flex;align-items:center;gap:.4rem;background:var(--sand);border-radius:14px;padding:.35rem;width:max-content}
+.stepper button{width:42px;height:42px;border-radius:10px;border:0;background:#fff;color:var(--dusk);cursor:pointer;font-size:.95rem;transition:background .25s,color .25s}
+.stepper button:hover{background:var(--coral);color:#fff}
+.stepper output{min-width:92px;text-align:center;font-weight:700}
+.toggles{display:grid;gap:.6rem}
+.field .tog{display:flex;align-items:center;gap:.8rem;margin:0;padding:.85rem 1rem;position:relative;border:2px solid #efe6d8;border-radius:14px;cursor:pointer;transition:border-color .25s,background .25s}
+.tog:hover{border-color:var(--aqua)}
+.tog input{position:absolute;opacity:0;pointer-events:none}
+.tog .box{width:22px;height:22px;border-radius:7px;border:2px solid #cfc3b0;display:grid;place-items:center;color:#fff;font-size:.7rem;transition:all .25s;flex:none}
+.tog input:checked ~ .box{background:var(--aqua);border-color:var(--aqua)}
+.tog input:focus-visible ~ .box{outline:3px solid var(--aqua);outline-offset:2px}
+.tog:has(input:checked){border-color:var(--aqua);background:#f1fbfc}
+.tog .t{flex:1;font-weight:600;font-size:.95rem;color:var(--dusk)}
+.tog .pr{font-weight:700;color:var(--coral-d);font-size:.9rem;background:#fff4ef;padding:.25rem .65rem;border-radius:999px;white-space:nowrap}
+.tog .box i{opacity:0;transform:scale(.5);transition:opacity .2s,transform .2s}
+.tog input:checked ~ .box i{opacity:1;transform:scale(1)}
+.sum-row{display:flex;justify-content:space-between;padding:.75rem 0;border-bottom:1px dashed rgba(255,255,255,.18);font-size:.95rem}
+.sum-row span:first-child{color:rgba(255,255,255,.75)}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:1.4rem 0 .4rem}
+.total b{font-family:'Bricolage Grotesque';font-size:2.6rem;font-weight:800;color:var(--amber);transition:transform .25s}
+.total b.bump{transform:scale(1.08)}
+.note{font-size:.82rem;color:rgba(255,255,255,.6)}
+.book-right .btn{margin-top:auto;width:100%}
+.assure{display:flex;flex-wrap:wrap;gap:1rem;margin:1.4rem 0;font-size:.85rem;color:rgba(255,255,255,.8)}
+.assure span{display:flex;gap:.45rem;align-items:center}
+.assure i{color:var(--aqua)}
+
+/* Reviews */
+.rev-top{display:flex;align-items:center;gap:2rem;flex-wrap:wrap;justify-content:space-between;margin-bottom:2.5rem}
+.score{display:flex;align-items:center;gap:1rem;background:#fff;padding:1rem 1.4rem;border-radius:20px;box-shadow:0 12px 30px -20px rgba(19,35,58,.4)}
+.score b{font-family:'Bricolage Grotesque';font-size:2.6rem;color:var(--dusk);line-height:1}
+.score .stars{color:var(--amber)}
+.score small{color:var(--muted);font-weight:600}
+.reviews{columns:3 280px;column-gap:1.2rem}
+.rev{break-inside:avoid;background:#fff;border-radius:20px;padding:1.4rem;margin-bottom:1.2rem;border:1px solid #efe6d8;transition:transform .35s var(--ease),box-shadow .35s}
+.rev:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.rev .q{color:var(--coral);font-size:1.3rem}
+.rev p{margin:.6rem 0 1rem;color:#384152}
+.who{display:flex;align-items:center;gap:.75rem}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--aqua),var(--dusk));color:#fff;display:grid;place-items:center;font-weight:700;overflow:hidden;flex:none}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.who b{display:block;font-size:.95rem}
+.who small{color:var(--muted)}
+.rev .tag{display:inline-block;font-size:.75rem;font-weight:700;background:var(--aqua-l);color:#0f6670;padding:.2rem .6rem;border-radius:999px}
+
+/* Host */
+.host{padding-top:0}
+.host-card{display:grid;grid-template-columns:auto 1fr auto;gap:2rem;align-items:center;background:#fff;border-radius:28px;padding:clamp(1.6rem,3vw,2.4rem);border:1px solid #efe6d8}
+.host-pic{width:120px;height:120px;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--amber),var(--coral),var(--aqua))}
+.host-pic div{width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--dusk);color:#fff;display:grid;place-items:center;font-family:'Bricolage Grotesque';font-size:2.4rem;font-weight:800;border:4px solid #fff}
+.host-pic img{width:100%;height:100%;object-fit:cover}
+.host h3{font-size:1.8rem;color:var(--dusk)}
+.host-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin:.5rem 0 .8rem;font-size:.9rem;color:var(--muted);font-weight:600}
+.host-meta i{color:var(--coral);margin-right:.3rem}
+.host p{color:#384152;max-width:60ch}
+
+/* Good to know */
+.know-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,3.5rem)}
+.temps{display:grid;gap:.8rem;margin-top:1.6rem}
+.temp{display:flex;align-items:center;gap:1rem;background:#fff;border-radius:16px;padding:1rem 1.2rem;border-left:5px solid var(--c)}
+.temp i{color:var(--c);font-size:1.3rem;width:26px;text-align:center}
+.temp div{flex:1}
+.temp b{display:block;color:var(--dusk)}
+.temp small{color:var(--muted)}
+.temp .deg{font-family:'Bricolage Grotesque';font-weight:800;font-size:1.2rem;color:var(--dusk)}
+.rules{list-style:none;margin-top:1.6rem;display:grid;gap:.2rem}
+.rules li{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid #e9dfcf}
+.rules i{width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;font-size:1rem}
+.rules .ok i{background:#e3f6ee;color:#1f8a5b}
+.rules .no i{background:#fde7e1;color:var(--coral-d)}
+.rules .info i{background:var(--aqua-l);color:#0f6670}
+.rules b{display:block;color:var(--dusk)}
+.rules span{font-size:.9rem;color:var(--muted)}
+
+/* CTA band */
+.cta-band{position:relative;padding:0;overflow:hidden}
+.cta-band .bg{position:absolute;inset:0}
+.cta-band .bg img{width:100%;height:100%;object-fit:cover}
+.cta-band .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,35,58,.92),rgba(242,119,90,.55))}
+.cta-in{position:relative;padding:clamp(4rem,8vw,6rem) 0;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta-in h2{font-size:clamp(2rem,4.5vw,3.4rem);max-width:16ch}
+.cta-in p{color:rgba(255,255,255,.85);margin-top:.6rem}
+
+/* Footer */
+footer{background:#0d1a2c;color:rgba(255,255,255,.75);padding:4rem 0 0}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem;padding-bottom:3rem}
+footer h4{color:#fff;font-family:'Bricolage Grotesque';font-size:1.1rem;margin-bottom:1rem}
+footer ul{list-style:none;display:grid;gap:.6rem}
+footer a{transition:color .25s}
+footer a:hover{color:var(--amber)}
+footer li i{width:20px;color:var(--coral);margin-right:.4rem}
+.f-about{margin-top:1rem;max-width:36ch;font-size:.95rem}
+.copy{border-top:1px solid rgba(255,255,255,.1);padding:1.4rem 0;text-align:center;font-size:.88rem}
+
+/* Mobile sticky book bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;box-shadow:0 -10px 30px -10px rgba(19,35,58,.35);padding:.75rem 4%;display:none;align-items:center;justify-content:space-between;gap:1rem;transform:translateY(110%);transition:transform .4s var(--ease)}
+.mbar.show{transform:none}
+.mbar b{font-family:'Bricolage Grotesque';font-size:1.3rem;color:var(--dusk)}
+.mbar small{display:block;color:var(--muted);font-size:.8rem}
+.mbar .btn{padding:.75rem 1.2rem}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.dl1{transition-delay:.12s}.reveal.dl2{transition-delay:.24s}
+
+/* Responsive */
+@media (max-width:1024px){
+  .panel{grid-template-columns:repeat(2,1fr)}
+  .panel > *{border-left:0;border-top:1px solid #efe6d8}
+  .panel > *:nth-child(even){border-left:1px solid #efe6d8}
+  .panel > .p-price{border-top:0}.panel > .fact:nth-child(2){border-top:0}
+  .panel .p-cta{grid-column:span 2;border-left:0;padding:1rem 1.4rem 1.3rem}
+  .panel .p-cta .btn{width:100%}
+  .pool-grid,.amen-grid,.book-card,.know-grid{grid-template-columns:1fr}
+  .pool-photo .main{aspect-ratio:16/11}
+  .pool-photo .badge{left:1rem}
+  .host-card{grid-template-columns:auto 1fr}
+  .host-card .btn{grid-column:span 2;justify-self:start}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .f-grid > div:first-child{grid-column:span 2}
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .menu{position:fixed;inset:0 0 0 auto;width:min(320px,85vw);background:var(--dusk);flex-direction:column;align-items:flex-start;padding:5.5rem 2rem 2rem;gap:1.4rem;transform:translateX(100%);transition:transform .4s var(--ease);box-shadow:-20px 0 40px rgba(0,0,0,.3)}
+  .menu.open{transform:none}
+  .menu a{font-size:1.1rem}
+  .menu .btn{width:100%}
+  .burger{position:relative;z-index:61}
+  .mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .t1{grid-column:span 2;grid-row:span 2}.t2,.t4{grid-column:span 1;grid-row:span 1}.t3,.t5{grid-column:span 2;grid-row:span 1}
+  .mbar{display:flex}
+  footer{padding-bottom:4.5rem}
+}
+@media (max-width:560px){
+  .hero-mid{padding:6.5rem 0 1.6rem}
+  .hero h1{margin:.9rem 0 .8rem}
+  .hero-cta{display:grid;grid-template-columns:1fr;gap:.6rem;margin-top:1.4rem}
+  .hero-cta .btn{width:100%;padding:.85rem 1.2rem;font-size:.95rem;white-space:nowrap}
+  /* compact booking panel: price row, 3 facts in a row, button */
+  .panel{grid-template-columns:repeat(3,1fr);border-radius:20px;margin-bottom:-28px}
+  .panel > *{padding:.85rem .5rem;border:0!important}
+  .panel > .p-price{grid-column:span 3;display:flex;align-items:center;justify-content:space-between;padding:1rem 1.1rem;border-bottom:1px solid #efe6d8!important}
+  .p-price b{font-size:1.6rem}
+  .p-price .stars{margin-top:0}
+  .panel > .fact{flex-direction:column;text-align:center;gap:.35rem}
+  .panel > .fact + .fact{border-left:1px solid #efe6d8!important}
+  .fact i{width:34px;height:34px;font-size:.9rem}
+  .fact strong{font-size:.95rem}
+  .fact span{font-size:.7rem;line-height:1.25;display:block}
+  .panel .p-cta{grid-column:span 3;padding:.2rem 1rem 1rem}
+  .deck{height:56px}
+  /* saltwater badge sits under the photo instead of covering it */
+  .pool-photo .badge{position:relative;left:auto;bottom:auto;margin:-1.4rem 1rem 0;padding:.7rem .95rem;width:max-content;max-width:calc(100% - 2rem);border-radius:14px}
+  .pool-photo .badge i{font-size:1.25rem}
+  .pool-photo .badge b{font-size:.95rem}
+  .pool-photo .badge span{font-size:.75rem}
+  /* booking form */
+  .book-left,.book-right{padding:1.5rem 1.2rem}
+  .book-card{border-radius:24px}
+  .field{margin-top:1.1rem}
+  .stepper{width:100%;justify-content:space-between}
+  .stepper output{flex:1}
+  .field .tog{padding:.75rem .9rem}
+  .total b{font-size:2.2rem}
+  .assure{gap:.6rem;flex-direction:column}
+  .specs,.inc{grid-template-columns:1fr 1fr}
+  .spec{padding:.95rem}
+  .host-card{grid-template-columns:1fr;text-align:left}
+  .host-card .btn{grid-column:auto}
+  .f-grid{grid-template-columns:1fr}
+  .f-grid > div:first-child{grid-column:auto}
+  .rev-top .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rise,.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Sunset Oasis home"><span class="mark"><i class="fa-solid fa-water"></i></span>Sunset Oasis</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+    <ul class="menu" id="menu">
+      <li><a href="#pool">The Pool</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#know">Good to Know</a></li>
+      <li><a href="#book" class="btn btn-primary"><i class="fa-regular fa-calendar-check"></i> Book Now</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" aria-label="Welcome">
+  <div class="hero-far">
+    <img src="https://swimply.imgix.net/thumbnails/1720123091007-image.jpg?auto=format,compress&w=2000&q=75" alt="Sunset Oasis saltwater pool with waterfalls in a private San Diego backyard" fetchpriority="high">
+  </div>
+  <div class="hero-mid">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="chip rise d1"><i class="fa-solid fa-location-dot"></i> San Diego, California</span>
+        <h1 class="rise d2">Your private <em>Sunset Oasis</em></h1>
+        <p class="rise d3">A heated saltwater pool with two waterfalls, a bubbling hot tub and colour changing lights. Book it by the hour for family days, birthdays and slow summer evenings.</p>
+        <div class="hero-cta rise d4">
+          <a href="#book" class="btn btn-primary">Check price &amp; book <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#gallery" class="btn btn-ghost"><i class="fa-regular fa-images"></i> See photos</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-close rise d5">
+    <div class="wrap">
+      <div class="panel">
+        <div class="p-price"><b>$45 <small>/ hour</small></b><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>5.0</span></div></div>
+        <div class="fact"><i class="fa-solid fa-user-group"></i><div><strong>25 guests</strong><span>All ages welcome</span></div></div>
+        <div class="fact"><i class="fa-solid fa-ruler-vertical"></i><div><strong>2 to 7 ft</strong><span>Diving allowed</span></div></div>
+        <div class="fact"><i class="fa-solid fa-rotate-left"></i><div><strong>Free cancel</strong><span>Up to 1 day before</span></div></div>
+        <div class="p-cta"><a href="https://swimply.com/pooldetails/46375" target="_blank" rel="noopener" class="btn btn-primary">Book on Swimply <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+      </div>
+    </div>
+    <div class="deck" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- POOL -->
+<section id="pool">
+  <div class="wrap pool-grid">
+    <div class="pool-photo reveal">
+      <div class="main"><img src="https://swimply.imgix.net/thumbnails/46375-32976664881678378955.jpeg?auto=format,compress&w=1200&q=75" alt="Kidney shaped pool with waterfalls and lounge area" loading="lazy"></div>
+      <div class="badge"><i class="fa-solid fa-droplet"></i><div><b>Saltwater pool</b><span>Gentle on skin and eyes</span></div></div>
+    </div>
+    <div class="reveal dl1">
+      <span class="eyebrow">The pool</span>
+      <h2 class="h2">A backyard escape built for long, easy days</h2>
+      <p class="lead">Built in 2020, this kidney shaped pool has a shallow Baja shelf for little ones and loungers, a 7 ft deep end for cannonballs, and two waterfalls you can hear from the grass. When the sun drops, switch on the colour changing lights in the pool and hot tub.</p>
+      <div class="specs">
+        <div class="spec"><i class="fa-solid fa-ruler-combined"></i><b>15 × 30 ft</b><span>Kidney shape</span></div>
+        <div class="spec"><i class="fa-solid fa-person-swimming"></i><b>2 to 7 ft deep</b><span>Diving and flips allowed</span></div>
+        <div class="spec"><i class="fa-solid fa-hot-tub-person"></i><b>Hot tub</b><span>Add on for $25/hr</span></div>
+        <div class="spec"><i class="fa-solid fa-temperature-arrow-up"></i><b>Pool heating</b><span>Add on, ready in about 3 hrs</span></div>
+      </div>
+      <ul class="highlights">
+        <li><i class="fa-solid fa-water"></i> Two waterfalls</li>
+        <li><i class="fa-solid fa-umbrella-beach"></i> Baja tanning shelf</li>
+        <li><i class="fa-solid fa-lightbulb"></i> Colour changing lights</li>
+        <li><i class="fa-solid fa-seedling"></i> Big lawn for games</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="g-head reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--amber)">Gallery</span>
+        <h2 class="h2">Take a look around</h2>
+        <p class="lead">Tap any photo to open it full screen. Use your arrow keys to browse.</p>
+      </div>
+      <a href="#book" class="btn btn-primary">I want this pool <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="mosaic reveal dl1" id="mosaic">
+      <button class="tile t1" data-i="0"><img src="https://swimply.imgix.net/thumbnails/1720123091007-image.jpg?auto=format,compress&w=1200&q=75" alt="Pool and waterfalls in the backyard" loading="lazy"></button>
+      <button class="tile t2" data-i="1"><img src="https://swimply.imgix.net/thumbnails/1720123091460-image.jpg?auto=format,compress&w=900&q=75" alt="Another view of the pool" loading="lazy"></button>
+      <button class="tile t4" data-i="2"><img src="https://swimply.imgix.net/thumbnails/46375-32976664881678378955.jpeg?auto=format,compress&w=900&q=75" alt="Pool with lounge seating" loading="lazy"></button>
+      <button class="tile t5" data-i="3"><img src="https://swimply.imgix.net/thumbnails/1719974873441-image.jpg?auto=format,compress&w=900&q=75" alt="Backyard and pool area" loading="lazy"></button>
+      <button class="tile t3" data-i="4"><img src="https://swimply.imgix.net/thumbnails/1720123091221-image.jpg?auto=format,compress&w=1400&q=75" alt="Wide view of the pool and yard" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section id="amenities">
+  <div class="wrap amen-grid">
+    <div class="reveal">
+      <span class="eyebrow">Amenities</span>
+      <h2 class="h2">Everything is ready when you arrive</h2>
+      <p class="lead">Bring towels, snacks and your crew. The rest is already set up around the water.</p>
+      <div class="inc">
+        <div><i class="fa-solid fa-sun"></i> Great sunlight</div>
+        <div><i class="fa-solid fa-umbrella"></i> Shade &amp; umbrellas</div>
+        <div><i class="fa-solid fa-couch"></i> Lounge chairs</div>
+        <div><i class="fa-solid fa-chair"></i> Standard chairs</div>
+        <div><i class="fa-solid fa-life-ring"></i> Pool toys</div>
+        <div><i class="fa-solid fa-moon"></i> Night lighting</div>
+        <div><i class="fa-solid fa-car"></i> Parking for 6 cars</div>
+        <div><i class="fa-solid fa-eye-slash"></i> Very private yard</div>
+      </div>
+    </div>
+    <div class="addons reveal dl1">
+      <h3>Make it extra</h3>
+      <p>Optional add ons you can choose while booking.</p>
+      <div class="addon"><span class="ic"><i class="fa-solid fa-hot-tub-person"></i></span><div><b>Hot tub</b><small>With colour changing lights</small></div><span class="p">$25<small style="font-size:.8rem;color:inherit">/hr</small></span></div>
+      <div class="addon"><span class="ic"><i class="fa-solid fa-temperature-high"></i></span><div><b>Heated pool</b><small>Needs about 3 hours to warm up</small></div><span class="p">$100</span></div>
+      <div class="addon"><span class="ic"><i class="fa-solid fa-fire-burner"></i></span><div><b>Grill</b><small>Cook poolside for the group</small></div><span class="p">$45</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;margin-bottom:2.5rem">
+      <span class="eyebrow">Plan your swim</span>
+      <h2 class="h2">See your price in seconds</h2>
+      <p class="lead" style="margin-inline:auto">Pick your hours and extras, then finish your booking securely on Swimply.</p>
+    </div>
+    <div class="book-card reveal dl1">
+      <div class="book-left">
+        <div class="field">
+          <span class="lbl" id="hl"><i class="fa-regular fa-clock" style="color:var(--coral)"></i> How many hours?</span>
+          <div class="stepper" role="group" aria-labelledby="hl">
+            <button type="button" data-step="hours" data-d="-1" aria-label="Fewer hours"><i class="fa-solid fa-minus"></i></button>
+            <output id="hours">3 hours</output>
+            <button type="button" data-step="hours" data-d="1" aria-label="More hours"><i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+        <div class="field">
+          <span class="lbl" id="gl"><i class="fa-solid fa-user-group" style="color:var(--coral)"></i> How many guests?</span>
+          <div class="stepper" role="group" aria-labelledby="gl">
+            <button type="button" data-step="guests" data-d="-1" aria-label="Fewer guests"><i class="fa-solid fa-minus"></i></button>
+            <output id="guests">6 guests</output>
+            <button type="button" data-step="guests" data-d="1" aria-label="More guests"><i class="fa-solid fa-plus"></i></button>
+          </div>
+        </div>
+        <div class="field">
+          <span class="lbl"><i class="fa-solid fa-plus" style="color:var(--coral)"></i> Add extras</span>
+          <div class="toggles">
+            <label class="tog"><input type="checkbox" id="xTub"><span class="box"><i class="fa-solid fa-check"></i></span><span class="t">Hot tub</span><span class="pr">$25/hr</span></label>
+            <label class="tog"><input type="checkbox" id="xHeat"><span class="box"><i class="fa-solid fa-check"></i></span><span class="t">Heated pool</span><span class="pr">$100</span></label>
+            <label class="tog"><input type="checkbox" id="xGrill"><span class="box"><i class="fa-solid fa-check"></i></span><span class="t">Grill</span><span class="pr">$45</span></label>
+          </div>
+        </div>
+      </div>
+      <div class="book-right" aria-live="polite">
+        <h3 style="font-size:1.5rem">Your swim estimate</h3>
+        <div style="margin-top:1rem" id="lines"></div>
+        <div class="total"><span>Estimated total</span><b id="total">$135</b></div>
+        <p class="note">Estimate before Swimply service fees and taxes. Your final price is confirmed on Swimply.</p>
+        <div class="assure">
+          <span><i class="fa-solid fa-rotate-left"></i> Free cancellation 1 day before</span>
+          <span><i class="fa-solid fa-shield-halved"></i> Secure payment</span>
+          <span><i class="fa-regular fa-clock"></i> Host replies within 12 hrs</span>
+        </div>
+        <a href="https://swimply.com/pooldetails/46375" target="_blank" rel="noopener" class="btn btn-primary">Continue to booking <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="rev-top reveal">
+      <div>
+        <span class="eyebrow">Reviews</span>
+        <h2 class="h2">Families keep coming back</h2>
+      </div>
+      <div class="score">
+        <b>5.0</b>
+        <div><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><small>From 6 guest reviews</small></div>
+      </div>
+    </div>
+    <div class="reviews">
+      <article class="rev reveal"><i class="fa-solid fa-quote-left q"></i><p>An amazing visit. The pool and the yard were immaculate and we will definitely be booking again.</p><div class="who"><span class="avatar">J</span><div><b>Jason</b><small>Family hangout</small></div></div></article>
+      <article class="rev reveal dl1"><i class="fa-solid fa-quote-left q"></i><p>Very family friendly pool. We had such a great time.</p><div class="who"><span class="avatar">M</span><div><b>Marisela</b><small>Family visit</small></div></div></article>
+      <article class="rev reveal dl2"><i class="fa-solid fa-quote-left q"></i><p>We spent Labor Day here as a family. Patrick was so friendly and welcoming, and the pool was wonderful.</p><div class="who"><span class="avatar">A</span><div><b>Amber</b><small><span class="tag">Labor Day</span></small></div></div></article>
+      <article class="rev reveal"><i class="fa-solid fa-quote-left q"></i><p>Communication was easy from start to finish and we really enjoyed our visit.</p><div class="who"><span class="avatar">C</span><div><b>Cyndi</b><small>Family hangout</small></div></div></article>
+      <article class="rev reveal dl1"><i class="fa-solid fa-quote-left q"></i><p>The whole family enjoyed our time at the pool.</p><div class="who"><span class="avatar">J</span><div><b>Jennie</b><small>Family hangout</small></div></div></article>
+      <article class="rev reveal dl2"><i class="fa-solid fa-quote-left q"></i><p>Great pool setup and Patrick was kind and friendly. We would come back.</p><div class="who"><span class="avatar">C</span><div><b>Candess</b><small>Pool day</small></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- HOST -->
+<section class="host">
+  <div class="wrap">
+    <div class="host-card reveal">
+      <div class="host-pic"><div id="hostPic">P</div></div>
+      <div>
+        <span class="eyebrow">Your host</span>
+        <h3>Meet Patrick</h3>
+        <div class="host-meta">
+          <span><i class="fa-solid fa-medal"></i>Navy veteran</span>
+          <span><i class="fa-regular fa-calendar"></i>Hosting since 2022</span>
+          <span><i class="fa-regular fa-clock"></i>Replies within 12 hours</span>
+        </div>
+        <p>Patrick is a mortgage broker and Navy veteran who built this backyard escape for his family. Since they can't use it every day, he shares it with guests who want a private, relaxed place to swim close to home.</p>
+      </div>
+      <a href="https://swimply.com/pooldetails/46375" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-regular fa-message"></i> Message Patrick</a>
+    </div>
+  </div>
+</section>
+
+<!-- GOOD TO KNOW -->
+<section id="know" style="padding-top:2rem">
+  <div class="wrap know-grid">
+    <div class="reveal">
+      <span class="eyebrow">Water temperature</span>
+      <h2 class="h2">When to swim</h2>
+      <p class="lead">The pool runs on San Diego sunshine. Add pool heating for cooler months.</p>
+      <div class="temps">
+        <div class="temp" style="--c:var(--coral)"><i class="fa-solid fa-sun"></i><div><b>July to September</b><small>Peak swim season</small></div><span class="deg">75 to 80°F</span></div>
+        <div class="temp" style="--c:var(--amber)"><i class="fa-solid fa-cloud-sun"></i><div><b>April to June</b><small>Refreshing, heating recommended</small></div><span class="deg">65 to 75°F</span></div>
+        <div class="temp" style="--c:var(--aqua)"><i class="fa-solid fa-snowflake"></i><div><b>Winter</b><small>Perfect for a cold plunge</small></div><span class="deg">Cold</span></div>
+      </div>
+    </div>
+    <div class="reveal dl1">
+      <span class="eyebrow">Good to know</span>
+      <h2 class="h2">Before you book</h2>
+      <ul class="rules">
+        <li class="ok"><i class="fa-solid fa-children"></i><div><b>All ages welcome</b><span>Keep it family friendly and respectful of neighbours.</span></div></li>
+        <li class="no"><i class="fa-solid fa-paw"></i><div><b>No pets</b><span>Please leave furry friends at home.</span></div></li>
+        <li class="no"><i class="fa-solid fa-restroom"></i><div><b>No restroom on site</b><span>Plan ahead for longer bookings.</span></div></li>
+        <li class="info"><i class="fa-solid fa-square-parking"></i><div><b>Parking for 6 cars</b><span>Carpool if your group is bigger.</span></div></li>
+        <li class="info"><i class="fa-solid fa-map-pin"></i><div><b>Exact address after booking</b><span>Private yard, may be visible from the main house.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="bg"><img src="https://swimply.imgix.net/thumbnails/1720123091221-image.jpg?auto=format,compress&w=1800&q=70" alt="" loading="lazy"></div>
+  <div class="wrap cta-in reveal">
+    <div>
+      <h2>Your next pool day starts here</h2>
+      <p>$45 an hour for up to 25 guests. Free cancellation up to 1 day before.</p>
+    </div>
+    <a href="https://swimply.com/pooldetails/46375" target="_blank" rel="noopener" class="btn btn-primary">Book Sunset Oasis <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap f-grid">
+    <div>
+      <a href="#top" class="logo"><span class="mark"><i class="fa-solid fa-water"></i></span>Sunset Oasis</a>
+      <p class="f-about">A private saltwater pool with waterfalls, a hot tub and colour changing lights in San Diego, available by the hour.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#pool">The Pool</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#book">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i>San Diego, California</li>
+        <li><i class="fa-regular fa-clock"></i>Replies within 12 hours</li>
+        <li><i class="fa-solid fa-user"></i>Hosted by Patrick</li>
+        <li><a href="https://swimply.com/pooldetails/46375" target="_blank" rel="noopener"><i class="fa-regular fa-calendar-check"></i>Check availability</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Sunset Oasis. All rights reserved.</div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <div><b>$45/hr</b><small><i class="fa-solid fa-star" style="color:var(--amber)"></i> 5.0 · up to 25 guests</small></div>
+  <a href="#book" class="btn btn-primary">Book now</a>
+</div>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+  <span class="lb-count" id="lbCount"></span>
+</div>
+
+<script>
+// Header + mobile bar
+const nav=document.getElementById('nav'),mbar=document.getElementById('mbar'),bookSec=document.getElementById('book');
+function onScroll(){
+  nav.classList.toggle('scrolled',scrollY>40);
+  const r=bookSec.getBoundingClientRect();
+  mbar.classList.toggle('show',scrollY>innerHeight*.7 && !(r.top<innerHeight && r.bottom>0));
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// Burger
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>{
+  const o=menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded',o);
+  burger.innerHTML=o?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>';
+});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{if(menu.classList.contains('open'))burger.click()}));
+
+// Reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// Lightbox
+const tiles=[...document.querySelectorAll('.tile')];
+const srcs=tiles.map(t=>t.querySelector('img').src.replace(/w=\d+/,'w=1800'));
+const alts=tiles.map(t=>t.querySelector('img').alt);
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCount=document.getElementById('lbCount');
+let cur=0,lastFocus=null;
+function show(i){cur=(i+srcs.length)%srcs.length;lbImg.src=srcs[cur];lbImg.alt=alts[cur];lbCount.textContent=(cur+1)+' / '+srcs.length}
+function openLb(i){lastFocus=document.activeElement;show(i);lb.classList.add('open');document.body.style.overflow='hidden';document.getElementById('lbClose').focus()}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+tiles.forEach(t=>t.addEventListener('click',()=>openLb(+t.dataset.i)));
+document.getElementById('lbClose').onclick=closeLb;
+document.getElementById('lbPrev').onclick=()=>show(cur-1);
+document.getElementById('lbNext').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
+
+// Estimator
+const state={hours:3,guests:6},lim={hours:[1,12],guests:[1,25]},RATE=45;
+const $=id=>document.getElementById(id);
+document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>{
+  const k=b.dataset.step,[mn,mx]=lim[k];state[k]=Math.min(mx,Math.max(mn,state[k]+ +b.dataset.d));calc();
+}));
+['xTub','xHeat','xGrill'].forEach(id=>$(id).addEventListener('change',calc));
+const fmt=n=>'$'+n.toLocaleString();
+function calc(){
+  const h=state.hours,g=state.guests;
+  $('hours').textContent=h+(h===1?' hour':' hours');
+  $('guests').textContent=g+(g===1?' guest':' guests');
+  const rows=[['Pool, '+h+' hr × $45',h*RATE]];
+  if($('xTub').checked)rows.push(['Hot tub, '+h+' hr × $25',h*25]);
+  if($('xHeat').checked)rows.push(['Heated pool',100]);
+  if($('xGrill').checked)rows.push(['Grill',45]);
+  rows.push(['Guests',g+' of 25']);
+  $('lines').innerHTML=rows.map(r=>`<div class="sum-row"><span>${r[0]}</span><span>${typeof r[1]==='number'?fmt(r[1]):r[1]}</span></div>`).join('');
+  const t=rows.reduce((s,r)=>s+(typeof r[1]==='number'?r[1]:0),0);
+  const el=$('total');el.textContent=fmt(t);el.classList.remove('bump');void el.offsetWidth;el.classList.add('bump');setTimeout(()=>el.classList.remove('bump'),250);
+}
+calc();
+
+// Host photo with fallback to initial
+(function(){const i=new Image();i.alt='Patrick, your host';i.onload=()=>{const d=$('hostPic');d.textContent='';d.appendChild(i)};i.src='https://images.swimply.com/thumbnails/profile_1743970657.avif?w=240';})();
+
+$('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
